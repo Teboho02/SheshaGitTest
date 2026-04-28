@@ -1,0 +1,16 @@
+/.vs/*
+**/*.suo
+**/*.user
+**/*.bak
+**/*.orig
+**/UpgradeLog.htm
+**/bin/*
+**/obj/*
+**/App_Data/Logs/*
+**/ElmahLogs/*
+Logs
+/src/Teboho.testapp.Web.Host/web.config
+/src/Teboho.testapp.Web.Host/Teboho.testapp.Web.Core.xml
+/sh.exe.stackdump
+
+
